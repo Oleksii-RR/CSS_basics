@@ -1,0 +1,91 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.price-card {
+    background-color: #e65e5e;
+    width: 260px;
+    border-radius: 16px;
+    overflow: hidden;
+    padding-top: 20px;
+    transition: 0.3s;
+}
+
+.price-card:hover {
+    box-shadow: 0 10px 25px #db5959e6;
+}
+
+.card-content {
+    background-color: #ffffff;
+    border-radius: 30px 30px 0 0;
+    padding: 20px;
+    text-align: center;
+}
+
+.card-content h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    font-size: 22px;
+    font-weight: 500;
+    color: #e65e5e;
+    margin-bottom: 15px;
+}
+
+.price-features {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.price-features li {
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #555555;
+}
+
+.price-button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: #e65e5e;
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.price-card-recomended {
+    transform: scale(1.1);
+    background-color: #721e1e;
+    margin-top: -20px;
+    box-shadow: 0 15px 35px #721e1e;
+}
+
+.price-card-recomended h3 {
+    font-size: 24px;
+}
+
+.price-card-recomended p {
+    font-size: 28px;
+}
+
+.price-card-recomended li {
+    font-size: 16px;
+}
+
+.price-card-recomended .price-button {
+    background-color: #721e1e;
+}
